@@ -1,0 +1,82 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Kontak Kami - Bakpia Tugu Rasa Jogja</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-bakpia sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Bakpia Tugu Rasa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- KONTEN UTAMA -->
+    <main class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold text-bakpia mb-4">Kunjungi Outlet & Hubungi Kami</h2>
+            <div class="row g-4">
+                <!-- Info Outlet -->
+                <div class="col-12 col-md-5">
+                    <div class="p-4 bg-white rounded border shadow-sm h-100">
+                        <h5 class="fw-bold text-bakpia mb-3">Outlet Pusat Yogyakarta</h5>
+                        <p class="mb-2"><strong>Alamat Produksi & Toko:</strong><br>Jl. KS Tubun (Pathuk) No. 88, Ngampilan, Kota Yogyakarta, DIY 55261</p>
+                        <p class="mb-2"><strong>WhatsApp Pemesanan:</strong><br>0813-2888-9900</p>
+                        <p class="mb-2"><strong>Instagram:</strong><br>@bakpiatugurasa.jogja</p>
+                        <p class="mb-0"><strong>Jam Buka Outlet:</strong><br>Setiap Hari (07.00 - 21.00 WIB)</p>
+                    </div>
+                </div>
+
+                <!-- Form Pesan -->
+                <div class="col-12 col-md-7">
+                    <div class="p-4 bg-white border rounded shadow-sm">
+                        <h5 class="fw-bold text-bakpia mb-3">Tanya Stok / Pesanan Partai Besar</h5>
+                        <form id="formKontak">
+                            <div class="mb-3">
+                                <label for="namaKontak" class="form-label">Nama Lengkap</label>
+                                <input type="text" class="form-control" id="namaKontak" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="emailKontak" class="form-label">No. WhatsApp / Email</label>
+                                <input type="text" class="form-control" id="emailKontak" required>
+                            </div>
+                            <div class="mb-3">
+                                <label for="pesanKontak" class="form-label">Pesan Anda</label>
+                                <textarea class="form-control" id="pesanKontak" rows="4" placeholder="Tulis pertanyaan mengenai varian rasa atau pengiriman luar kota..." required></textarea>
+                            </div>
+                            <button type="submit" class="btn btn-bakpia px-4">Kirim Pesan</button>
+                        </form>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Bakpia Tugu Rasa UMKM Jogja - Project UAS TIK.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

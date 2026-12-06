@@ -1,0 +1,135 @@
+<!DOCTYPE html>
+<html lang="id">
+<head>
+    <meta charset="UTF-8">
+    <meta name="viewport" content="width=device-width, initial-scale=1.0">
+    <title>Katalog Bakpia - Bakpia Tugu Rasa Jogja</title>
+    <link href="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/css/bootstrap.min.css" rel="stylesheet">
+    <link rel="stylesheet" href="style.css">
+</head>
+<body>
+
+    <!-- HEADER / NAV -->
+    <nav class="navbar navbar-expand-lg navbar-dark bg-bakpia sticky-top shadow-sm">
+        <div class="container">
+            <a class="navbar-brand fw-bold" href="index.html">Bakpia Tugu Rasa</a>
+            <button class="navbar-toggler" type="button" data-bs-toggle="collapse" data-bs-target="#navbarNav">
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav ms-auto">
+                    <li class="nav-item"><a class="nav-link" href="index.html">Beranda</a></li>
+                    <li class="nav-item"><a class="nav-link" href="tentang.html">Tentang</a></li>
+                    <li class="nav-item"><a class="nav-link active fw-bold" href="katalog.html">Katalog</a></li>
+                    <li class="nav-item"><a class="nav-link" href="bayar.html">Bayar</a></li>
+                    <li class="nav-item"><a class="nav-link" href="kontak.html">Kontak</a></li>
+                </ul>
+            </div>
+        </div>
+    </nav>
+
+    <!-- KONTEN UTAMA -->
+    <main class="py-5">
+        <div class="container">
+            <h2 class="text-center fw-bold text-bakpia mb-2">Katalog Varian Bakpia</h2>
+            <p class="text-center text-muted mb-5">Semua kemasan berisi 15 biji bakpia. Klik tombol pesan untuk menuju pembayaran.</p>
+
+            <div class="row g-4">
+                <!-- Varian 1 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://asset.kompas.com/crops/BZ6Z25Y0XcjtoHBInh10nGsMM2Q=/3x0:700x465/750x500/data/photo/2021/03/17/60514d8851d3e.jpeg" class="card-img-top" alt="Bakpia Kacang Hijau" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Best Seller</span></div>
+                            <h5 class="card-title fw-bold">Bakpia Kacang Hijau Original</h5>
+                            <p class="card-text text-muted small">Varian klasik paling favorit dengan isian kacang hijau kupas lembut dan manis pas.</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 35.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Bakpia Kacang Hijau Original (Isi 15)', 35000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varian 2 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://medialampung.disway.id/upload/8ca9d8259dcf67eba1c42ee6c343b7d3.jpg" class="card-img-top" alt="Bakpia Cokelat Lumer" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Favorit Anak</span></div>
+                            <h5 class="card-title fw-bold">Bakpia Cokelat Lumer</h5>
+                            <p class="card-text text-muted small">Perpaduan kulit bakpia renyah dengan isian pasta cokelat pekat yang lumer di mulut.</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 40.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Bakpia Cokelat Lumer (Isi 15)', 40000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varian 3 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://www.gotravelly.com/blog/wp-content/uploads/2021/08/bakpia-jogja.jpg" class="card-img-top" alt="Bakpia Keju Susu" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Gurih Manis</span></div>
+                            <h5 class="card-title fw-bold">Bakpia Keju Susu Spesial</h5>
+                            <p class="card-text text-muted small">Isian keju parut premium berpadu dengan susu gurih yang nikmat disajikan bersama teh hangat.</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 42.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Bakpia Keju Susu Spesial (Isi 15)', 42000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varian 4 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://www.static-src.com/wcsstore/Indraprastha/images/catalog/full/catalog-image/99/MTA-180346814/bakpia_kencana_bakpia_kencana_kumbu_hitam_full01_j1vzjds4.jpg" class="card-img-top" alt="Bakpia Kumbu Hitam" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Legit Klasik</span></div>
+                            <h5 class="card-title fw-bold">Bakpia Kumbu Hitam</h5>
+                            <p class="card-text text-muted small">Terbuat dari kacang merah pilihan yang diolah hingga legit dengan aroma khas tradisional.</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 38.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Bakpia Kumbu Hitam (Isi 15)', 38000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varian 5 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://down-id.img.susercontent.com/file/id-11134207-822wn-mm7u9o2w6uiq64" class="card-img-top" alt="Bakpia Kukus Pandan" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Tekstur Bolu</span></div>
+                            <h5 class="card-title fw-bold">Bakpia Kukus Pandan Cokelat</h5>
+                            <p class="card-text text-muted small">Bakpia kukus selembut bolu dengan aroma daun pandan alami dan fla cokelat di dalamnya.</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 45.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Bakpia Kukus Pandan Cokelat (Isi 10)', 45000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Varian 6 -->
+                <div class="col-12 col-sm-6 col-md-4">
+                    <div class="card h-100 card-produk bg-white">
+                        <img src="https://www.bakpiamutiarajogja.com/wp-content/uploads/2022/03/bakpiamutiara_274870684_709889823503680_1961554485769477384_n.jpg" class="card-img-top" alt="Paket Mix" style="height: 220px; object-fit: cover;">
+                        <div class="card-body d-flex flex-column">
+                            <div><span class="badge badge-varian mb-2">Paket Hemat</span></div>
+                            <h5 class="card-title fw-bold">Paket Oleh-Oleh Mix 3 Rasa</h5>
+                            <p class="card-text text-muted small">Satu kotak berisi campuran rasa Kacang Hijau, Cokelat, dan Keju (masing-masing 5 biji).</p>
+                            <h5 class="text-bakpia fw-bold mt-auto mb-3">Rp 40.000 <small class="text-muted fw-normal">/ box</small></h5>
+                            <button onclick="pilihProduk('Paket Oleh-Oleh Mix 3 Rasa (Isi 15)', 40000)" class="btn btn-bakpia w-100">Pesan Sekarang</button>
+                        </div>
+                    </div>
+                </div>
+            </div>
+        </div>
+    </main>
+
+    <!-- FOOTER -->
+    <footer class="bg-dark text-white text-center py-3 mt-auto">
+        <div class="container">
+            <p class="mb-0">&copy; 2026 Bakpia Tugu Rasa UMKM Jogja - Project UAS TIK.</p>
+        </div>
+    </footer>
+
+    <script src="https://cdn.jsdelivr.net/npm/bootstrap@5.3.2/dist/js/bootstrap.bundle.min.js"></script>
+    <script src="script.js"></script>
+</body>
+</html>

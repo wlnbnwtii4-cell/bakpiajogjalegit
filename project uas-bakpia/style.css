@@ -1,0 +1,66 @@
+/* Pengaturan Umum */
+body {
+    font-family: 'Segoe UI', Tahoma, Geneva, Verdana, sans-serif;
+    display: flex;
+    flex-direction: column;
+    min-height: 100vh;
+    background-color: #fdfbf7; /* Krem lembut khas oleh-oleh Jogja */
+}
+
+main {
+    flex: 1;
+}
+
+/* Tema Warna Bakpia Jogja (Cokelat Sogan & Emas) */
+.bg-bakpia {
+    background-color: #5C3A21 !important; /* Cokelat Sogan */
+}
+
+.btn-bakpia {
+    background-color: #5C3A21;
+    color: #fff;
+    border: none;
+}
+
+.btn-bakpia:hover {
+    background-color: #422816;
+    color: #fff;
+}
+
+.text-bakpia {
+    color: #5C3A21 !important;
+}
+
+.badge-varian {
+    background-color: #D4A373;
+    color: #2b1a0e;
+}
+
+/* Hero Section di Beranda */
+.hero-section {
+    background: linear-gradient(rgba(35, 20, 10, 0.7), rgba(35, 20, 10, 0.7)), 
+                url('https://images.unsplash.com/photo-1589301760014-d929f3979dbc?auto=format&fit=crop&w=1200&q=80') center/cover no-repeat;
+    color: white;
+    padding: 110px 0;
+}
+
+/* Efek Hover pada Kartu Produk */
+.card-produk {
+    transition: transform 0.2s ease, box-shadow 0.2s ease;
+    border: 1px solid #eadbc8;
+}
+
+.card-produk:hover {
+    transform: translateY(-5px);
+    box-shadow: 0 10px 20px rgba(92, 58, 33, 0.15);
+}
+
+/* Penyesuaian Mobile */
+@media (max-width: 576px) {
+    .hero-section {
+        padding: 70px 15px;
+    }
+    .hero-section h1 {
+        font-size: 1.85rem;
+    }
+}
